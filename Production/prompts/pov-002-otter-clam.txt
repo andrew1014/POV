@@ -1,0 +1,15 @@
+# POV #002 — "POV: You're a Sea Otter Cracking a Clam at Golden Hour" — PROMPT (RECOVERED)
+
+RECOVERED 2026-12-20 from the Hermes session DB (session 20260901_200231_232818, message 3485,
+the video_generate tool result that echoes the prompt it submitted). It was never saved to a file
+at the time — this is the verbatim text, not a reconstruction.
+
+engine:      pixverse-v6 via FAL — endpoint fal-ai/pixverse/v6/text-to-video
+requested:   aspect_ratio 9:16, duration 15, no negative_prompt, no resolution param
+returned:    1920x1080 landscape, 24 fps, 15.04 s, H.264, no audio, 13,558,067 bytes
+post:        blur-pad to 1080x1920 — fg at native height 1080, centre 1080x1080 sharp band,
+             blurred fill top/bottom (band rows 420-1500 of 1920); birdsong bed
+final:       POV/Videos/POV You're a Sea Otter Cracking a Clam at Golden Hour.mp4
+
+--- PROMPT (verbatim) ---
+POV you are a sea otter floating on your back in a glassy Pacific cove at sunset, golden light shimmering on calm water. Your fuzzy belly visible in the foreground, you rest a clam on it and tap it open with a small rock, cracking it open with a satisfying pop. A tiny otter pup drifts beside you; you reach out and wrap a strand of kelp around you both so you don't float apart. Gentle bobbing camera, water lapping softly. Photorealistic, serene, dreamlike, no text.
