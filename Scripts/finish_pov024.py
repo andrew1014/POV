@@ -3,7 +3,7 @@
 
 Same construction as POV #002 (the otter): pixverse returned 1920x1072 landscape, so the
 vertical is made by the channel's blur-pad route (sharp 1080x1080 band, blurred fill).
-Bed: river_then_birds.wav (river once -> birdsong), loudnorm to -16 LUFS.
+Bed: english_meadow.mp3 @3300 s (birds only - no water), loudnorm to -22 LUFS (~ -21.3 measured).
 """
 import json
 import os
@@ -11,8 +11,9 @@ import subprocess
 
 SRC = r"E:\APEX\POV\TestVideos\raccoon024-final\render.mp4"
 DST = r"E:\APEX\POV\Videos\pov_raccoon_grape_VERT.mp4"
-BED = r"E:\APEX\Tools\assets\pov-beds\river_then_birds.wav"
-LUFS = "-16"
+BED = r"E:\APEX\Tools\assets\english_meadow.mp3"
+BED_OFFSET = 3300  # bird-only bed, fresh window (spent: 60..2700)
+LUFS = "-22"  # Andrew 2026-12-20: previous mix was too loud; river removed entirely
 
 BLURPAD = ("[0:v]split[bg][fg];[bg]scale=1080:1920,boxblur=18:2[b];"
            "[fg]scale=-1:1080[f];[b][f]overlay=(W-w)/2:(H-h)/2[v]")
@@ -41,7 +42,7 @@ def main():
         raise SystemExit("source is already vertical - use finish_vertical.py")
 
     tmp = r"E:\APEX\POV\TestVideos\raccoon024-final\_amb_tmp.wav"
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", "0", "-t", f"{dur + 0.3:.2f}",
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", str(BED_OFFSET), "-t", f"{dur + 0.3:.2f}",
                     "-i", BED, "-ac", "1", "-ar", "44100", tmp], check=True)
 
     chain = (BLURPAD + ";"

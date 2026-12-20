@@ -1,4 +1,4 @@
-# POV #024 - "POV: You're a Raccoon Kit Washing a Grape at Golden Hour" - UPLOAD PACKAGE
+# POV #024 - "POV: You're a Raccoon Whose Food Just Got Stolen" - UPLOAD PACKAGE
 
 **Channel:** Underfoot - handle `@underfootpov`
 **File to upload:** `E:\APEX\POV\Videos\pov_raccoon_grape_VERT.mp4`
@@ -11,18 +11,19 @@
 pixverse-v6 at 1080p, one 15 s pass, blur-padded exactly like POV #002. The otter template restored:
 second person, a companion beside you, a gentle bobbing camera, one cosy job.
 
+**The read:** you hold a grape in your own front paws, dip it, roll it - and a moment later both
+kits beside you have one and your paws are empty. It plays as a tiny heist comedy, so the title
+sells the robbery, not the washing.
+
 **How it was built:** 5 s probe on pixverse-v6, 1080p (1920x1072 landscape, $0.33) -> approved ->
 15 s final with the SAME prompt, same engine, 1080p (~$1.00). Then blur-pad 1080x1920 (sharp
-1080x1080 band) and the river/birds bed. Prompt text (94 words) is the otter prompt's structure
+1080x1080 band) and a birds-only bed. Prompt text (94 words) is the otter prompt's structure
 word for word: POV you are... / your own paws in the foreground / a second kit beside you /
 one action with a payoff / gentle bobbing camera, water lapping softly / serene, dreamlike, no text.
 
-**Audio:** `river_then_birds.wav` (CC0 river recording played once, crossfading into the English
-meadow birdsong), offset 0, loudnorm -16 LUFS.
-
-**Delivered as-is:** both kits look straight down the lens for much of the clip (the otter's pup
-was sleepy and nuzzling sideways; these two are bolder), and the closer kit's face rises large
-at ~14 s as it chews. The viewer's own paws leave frame around the last second.
+**Audio (revised 2026-12-20):** `english_meadow.mp3` @ offset 3300 s (daytime birds only - no
+water), fade 1.2 s in / 1.8 s out, loudnorm **-22 LUFS** (measured -21.3; the previous river mix
+was measured -14.8 and read as too loud).
 
 ---
 
@@ -30,18 +31,20 @@ at ~14 s as it chews. The viewer's own paws leave frame around the last second.
 
 **Title (keep <=60 chars):**
 ```
-POV: You're a Raccoon Kit Washing a Grape at Golden Hour
+POV: You're a Raccoon Whose Food Just Got Stolen
 ```
 
 **Description:**
 ```
+POV: the raccoon beside you has a grape. So do you. And then you don't.
+
 Raccoons don't actually wash their food. A study of ten captive raccoons at London Zoo found no cleaning effect from dunking - the animals went through the same paw motions with no water at all. What the water does is sharpen their touch: a raccoon's front paws are dense with touch receptors, and wet paws are more sensitive. Zoologists call it dousing - and the species name, Procyon lotor, means "washer" in Latin.
 
-Two kits at golden hour, a shallow forest stream: a grape in your own paws, dipped under the surface, rolled, lifted dripping and nibbled - a second kit beside you, with a grape of its own.
+Two kits at golden hour, a shallow forest stream: a grape in your own paws, dipped under the surface, rolled, lifted dripping and nibbled - and then your paws are empty.
 
 Underfoot - first-person footage from a world you walk past. New vantage every week.
 
-The smallest thing you've ever stopped to look at? It's in the comments.
+Would you have seen it coming? Tell us in the comments.
 
 #pov #raccoon #nature #shorts
 ```
@@ -54,9 +57,9 @@ The smallest thing you've ever stopped to look at? It's in the comments.
 
 **Caption:**
 ```
-POV: you're a raccoon kit washing a grape at golden hour. 🦝
+POV: you're a raccoon whose food just got stolen. 🦝
 
-Raccoons don't really wash their food - a study of ten captive raccoons found no cleaning effect. They dunk it to wake up their paws: a raccoon's front paws are packed with touch receptors, and wet paws are sharper. Their Latin name, Procyon lotor, means "washer". 🍇
+You had a grape. You dipped it in the stream, rolled it, lifted it - and then both of the raccoons beside you had one and your paws were empty. Raccoons don't really wash their food either: a study of ten captive raccoons found no cleaning effect; they dunk it to wake up their paws, which are packed with touch receptors.
 
 #pov #fyp #foryou #naturetok #wildlife #raccoon #raccoons #goldenhour #cinematic #satisfying #tinyworld #macro #nature #cute #wildlifephotography
 ```
@@ -69,9 +72,9 @@ Raccoons don't really wash their food - a study of ten captive raccoons found no
 
 **Caption:**
 ```
-POV: you're a raccoon kit washing a grape at golden hour.
+POV: you're a raccoon whose food just got stolen. 🦝
 
-A raccoon's front paws are packed with touch receptors, and water makes the skin more sensitive. They dunk the food, roll it between their paws, and lift it dripping - a behaviour naturalists call dousing.
+A grape in your paws, a stream at golden hour, a friend beside you - and a moment later the grape is gone and the friend has one. Raccoons dunk their food to wake up the touch receptors in their front paws; naturalists call it dousing.
 
 #pov #raccoon #wildlife #nature #goldenhour #cinematic #reels #reelsinstagram #satisfying #tinyworld #naturephotography #wildlifephotography #cute #macro #naturelovers
 ```
@@ -83,7 +86,7 @@ A raccoon's front paws are packed with touch receptors, and water makes the skin
 ## PINNED COMMENT IDEA
 
 ```
-raccoons don't wash their food - a study of ten captive raccoons at London Zoo found no cleaning effect; the dunking sharpens the touch of their paws, and their name Procyon lotor means "washer"
+you had a grape, you dipped it, you rolled it - then you looked up and both of them had one. raccoons don't wash their food; they douse it, which means dunking it to wake up the touch receptors in their paws. their name Procyon lotor means "washer"
 ```
 
 ---
@@ -97,6 +100,8 @@ raccoons don't wash their food - a study of ten captive raccoons at London Zoo f
   forepaws are dense with touch receptors (wet paws more sensitive); `lotor` is Latin for "washer"
   (Britannica, HowStuffWorks, Wikipedia "Raccoon", PA Game Commission, Washington DFW).
 - 15.04 s, one continuous take, no cut.
-- Built on pixverse-v6 1080p (the otter's engine) — first POV clip on it since #014 (15 Oct).
-- Known quirk: both kits hold eye contact with the lens through most of the clip; the closer kit's
-  face rises large at ~14 s.
+- Built on pixverse-v6 1080p (the otter's engine) - first POV clip on it since #014 (15 Oct).
+- Audio is birds only at -21.3 LUFS measured; the stream's water sounds were removed on Andrew's note
+  and the bed lowered ~6.5 dB.
+- Next time: pick scenery that reads as that animal's home (the stream was true to raccoon biology -
+  they forage shallows and douse - but it did not read as obvious habitat on screen).
