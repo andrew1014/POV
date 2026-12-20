@@ -1,0 +1,17 @@
+# POV #024 — "POV: You're a Raccoon Kit Washing a Grape at Golden Hour" — PROMPT
+
+engine:       pixverse-v6 via FAL — endpoint fal-ai/pixverse/v6/text-to-video
+requested:    duration 15, resolution 1080p, generate_audio false. NO aspect_ratio sent — pixverse
+              declares none, so it always returns landscape.
+returned:     1920x1072 landscape, 24 fps, 15.04 s, H.264, no audio, 19,835,023 bytes
+probe (5 s):  same prompt, same engine, 1080p — 1920x1072, 5.04 s, 5,174,468 bytes, approved
+post:         blur-pad to 1080x1920 — fg at native height 1080, centre 1080x1080 sharp band,
+              blurred fill top/bottom; bed river_then_birds.wav (offset 0), loudnorm -16 LUFS
+final:        E:\APEX\POV\Videos\pov_raccoon_grape_VERT.mp4 — 1080x1920, 24 fps, 15.04 s, H.264 + AAC
+
+Brief: the otter template restored — 94 words, second person, a companion beside you, one cosy job
+(dunk / roll / nibble the grape), gentle bobbing camera, "serene, dreamlike", no negative list.
+Engine switched back to pixverse-v6 (1080p) for the first time since POV #014 (15 Oct).
+
+--- PROMPT (verbatim) ---
+POV you are a raccoon kit crouched in a shallow forest stream at golden hour, golden light shimmering on the calm water. Your own small black paws are in the foreground at the bottom of the frame, holding a purple grape. Beside you a second raccoon kit sits in the water, its black-masked face turned toward you, both paws cupping a grape of its own. You dip the grape under the surface, roll it between your paws and lift it, dripping, to nibble. Gentle bobbing camera, water lapping softly. Photorealistic, serene, dreamlike, no text.
