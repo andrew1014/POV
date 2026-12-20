@@ -4,8 +4,6 @@
 **File to upload:** `E:\APEX\POV\Videos\pov_raccoon_grape_VERT.mp4`
 **Specs (verified):** 1080x1920 (9:16) - 15.04s - H.264 + AAC - no burned text
 **Status:** ready - Andrew uploads from his signed-in browser. Never claim it is posted.
-**Meme variant:** `E:\APEX\POV\Videos\pov_raccoon_grape_ohno_VERT.mp4` - 17.29 s, freeze at 11.50 s (grape at the lips) + Kreepa "Oh No" bridge, then the bite plays under the "oh no"s.
-**Meme edit v2 (song from the start, one shot per "oh no"):** `E:\APEX\POV\Videos\pov_raccoon_grape_ohno2_VERT.mp4` - 18.67 s: song 0:00-11.5 s, then cut to the 22.9 s "oh no" at the 11.5 s freeze; 24.6 s -> zoom on the mouth, 27.33 s -> the other raccoon's face, 28.35 s -> the viewer's empty paws.
 **Cover:** not needed - TikTok picks its own frame at upload.
 **Prompt (archived):** `POV\Production\prompts\pov-024-raccoon-grape.txt`
 
